@@ -1,6 +1,6 @@
-# 📺 YouTube Clone (HTML, CSS, JavaScript)
+# 📺 YouTube UI Clone — Learning Project (HTML, CSS, JavaScript)
 
-A fully responsive and interactive **YouTube-inspired web application** built using **HTML, CSS, and Vanilla JavaScript**. This project demonstrates DOM manipulation, dynamic rendering, and clean UI design while showcasing programming-related video content.
+A responsive **YouTube-inspired user interface** built with **HTML, CSS, and vanilla JavaScript** as a front-end learning project. It recreates the look and feel of a video browsing page — dynamic video cards, live search filtering, and clickable cards that open the real videos on YouTube. It is a UI/DOM-manipulation exercise, not a video platform: there is no backend, no uploads, and no accounts. This project is not affiliated with YouTube.
 
 ---
 
@@ -32,7 +32,6 @@ YouTube-Clone/
 ├── index.html        # Main HTML file
 ├── style.css         # Styling file
 ├── YouTubeClone.js   # JavaScript logic
-├── MainLogoYT.png    # Logo / Favicon
 └── README.md         # Documentation
 ```
 
@@ -84,7 +83,8 @@ document.getElementById('searchInput').addEventListener('input', function () {
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Daimx1214/youtube-clone.git
+git clone https://github.com/Daimx1214/YouTube-Clone.git
+cd YouTube-Clone
 ```
 
 2. Open the project folder
@@ -107,45 +107,24 @@ This project helps you understand:
 
 ## 📌 Future Improvements
 
-* 🔐 User authentication system
-* ❤️ Like / Subscribe feature
 * 📂 Category filtering
 * 🌙 Dark / Light mode
 * 📱 Enhanced mobile UI
 
 ---
 
-## 👨‍💻 Author
+## Author / Connect
 
-**Daim Ali**
+**Daim Ali** — Full Stack Developer (React, Node.js, ASP.NET Core, WordPress & SEO)
 
-* Computer Science Student
-* Passionate about Web Development & .NET
-* Building real-world projects
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository
-2. Create a new branch (`feature-name`)
-3. Commit your changes
-4. Push and open a Pull Request
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
+- Portfolio: https://daim-portfolio-wine.vercel.app
+- GitHub: https://github.com/Daimx1214
+- LinkedIn: https://www.linkedin.com/in/daimx1214
+- Fiverr: https://www.fiverr.com/daimx1214
+- Email: daimx1214@gmail.com
 
 ---
 
 ## ⭐ Support
 
 If you like this project, consider giving it a ⭐ on GitHub!
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
